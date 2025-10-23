@@ -1,0 +1,32 @@
+# 游戏行业股票预测项目 - 依赖包列表
+
+# 数据采集
+akshare>=1.11.0
+
+# 数据处理
+pandas>=1.5.0
+numpy>=1.23.0
+
+# 技术指标计算
+TA-Lib>=0.4.0
+
+# 机器学习
+scikit-learn>=1.2.0
+xgboost>=1.7.0
+
+# 深度学习
+torch>=2.0.0
+transformers>=4.21.0
+
+# 文本处理
+jieba>=0.42.0
+
+# 数据可视化
+matplotlib>=3.6.0
+seaborn>=0.12.0
+plotly>=5.13.0
+
+# 其他工具
+tqdm>=4.65.0
+pyyaml>=6.0
+
